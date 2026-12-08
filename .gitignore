@@ -1,0 +1,32 @@
+# Secrets & Credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+*.key
+*.pem
+*.token
+
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Jupyter & OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# AI / Agent Configs (local only)
+AGENTS.md
+INSTRUCTIONS.md
+.github/copilot-instructions.md
+.github/copilot-memories.jsonl
+.github/instructions/
+
+# data/raw/*.csv
