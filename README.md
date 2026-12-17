@@ -1,5 +1,9 @@
 # Agribusiness ML Internship
 
+[![Python](https://img.shields.io/badge/Python-3.11+-blue.svg?logo=python&logoColor=white)](https://python.org)
+[![Tests](https://img.shields.io/badge/Tests-25%20Passed-brightgreen.svg)](tests/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A four-week end-to-end machine learning project analyzing global crop yield drivers using FAO and World Bank agricultural data.
 
 ## Dataset
